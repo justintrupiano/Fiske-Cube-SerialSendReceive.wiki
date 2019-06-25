@@ -26,3 +26,6 @@ Processing scripts could just be ran through os.system('PROCESSING_SCRIPT') call
 3. Send variables to Processing with os.system(), return processed animations 
 4. Either return animation to user on page, or auto-send to animations folder. (offer the choice?)
 5. Refresh image list in main Cube loop (We should do this anyways)
+
+PixelPusher microcontroller
+http://www.heroicrobotics.com/products/pixelpusher
