@@ -18,3 +18,11 @@ Blake 5/25/19
 https://stackoverflow.com/questions/45967872/how-to-setup-local-domain-in-local-network-that-everyone-can-see
 
 Did a little research, and if we have a domain name (i.e. "FiskeCube.com"), we could set up an A record on a subdomain (i.e. "admin.FiskCube.com") that would redirect to the local IP when connected to the cube's Wifi network.  If you weren't connected to that network you would just get a "Cannot Connect" page. This would remove needing to remember IP addresses
+
+Processing scripts could just be ran through os.system('PROCESSING_SCRIPT') calls, so actually processing the images might not be that bad.  I'll need to get that code from Justin, because it doesn't seem to be in the repo.  
+^TODO
+1. Build basic HTML template for page (Ask for designer?)
+2. Get page to take images and store them as variables
+3. Send variables to Processing with os.system(), return processed animations 
+4. Either return animation to user on page, or auto-send to animations folder. (offer the choice?)
+5. Refresh image list in main Cube loop (We should do this anyways)
