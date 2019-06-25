@@ -11,3 +11,10 @@ https://www.newegg.com/wavlink-3074-usb/p/0J2-008P-00024?Description=usb%203%20h
 Each LED will run at 0.02 watts at (255,255,255). 0.02 x 4096 = 81.92 
 So two of these should be more than enough for power:
 https://www.newegg.com/cooler-master-mwe-gold-550-full-modular-mpy-5501-afaag-us-550w/p/N82E16817171130
+
+
+----------------------
+Blake 5/25/19
+https://stackoverflow.com/questions/45967872/how-to-setup-local-domain-in-local-network-that-everyone-can-see
+
+Did a little research, and if we have a domain name (i.e. "FiskeCube.com"), we could set up an A record on a subdomain (i.e. "admin.FiskCube.com") that would redirect to the local IP when connected to the cube's Wifi network.  If you weren't connected to that network you would just get a "Cannot Connect" page. This would remove needing to remember IP addresses
